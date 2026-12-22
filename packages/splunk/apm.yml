@@ -1,0 +1,17 @@
+name: splunk
+version: 0.1.0 # x-release-please-version
+description: Splunk app building, search tuning and field extraction.
+author: JacobPEvans
+license: Apache-2.0
+includes: auto
+dependencies:
+  apm:
+    - jpe-ai-agents/agent-skills/packages/core#v0
+    - splunk/splunk-agent-skills/skills/splunk-app-builder#0b73ff991dffaf4e47d3107afb250c22b9f2da0c # main
+    - splunk/splunk-agent-skills/skills/search-performance-optimizer#0b73ff991dffaf4e47d3107afb250c22b9f2da0c # main
+    - splunk/splunk-agent-skills/skills/field-extraction-and-cim-mapping#0b73ff991dffaf4e47d3107afb250c22b9f2da0c # main
+  mcp:
+    - name: splunkbase
+      registry: false
+      transport: http
+      url: https://api.splunkbase.splunk.com/mcp
