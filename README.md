@@ -20,7 +20,7 @@ with it.
 
 | Package | What it covers |
 | --- | --- |
-| `splunk` | Build Splunk apps, tune searches and map fields to the CIM; Splunkbase MCP server |
+| `splunk` | Build Splunk apps, tune searches and map fields to the CIM |
 
 Skills:
 
