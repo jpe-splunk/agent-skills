@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/jpe-splunk/agent-skills/compare/v0.1.0...v0.1.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **splunk:** leave the Splunkbase server out of the package ([#5](https://github.com/jpe-splunk/agent-skills/issues/5)) ([bdb4de3](https://github.com/jpe-splunk/agent-skills/commit/bdb4de3e61ca5d2cf4a77315f6f982bc7f0aa743))
+
 ## 0.1.0 (2026-12-22)
 
 
