@@ -1,36 +1,46 @@
-# .agents
+# agent-skills
 
-Agent skills for the jpe-splunk organization's repositories, in the
-[Agent Skills](https://agentskills.io) layout.
+[Agent Skills](https://agentskills.io) for Splunk, for Claude Code, Codex and
+Antigravity.
 
-## Layout
+## Quick start
 
-- `skills/<name>/SKILL.md`: one directory per skill.
-- `skills.sh.json`: skill groupings.
-- `.claude-plugin/marketplace.json`: the Claude Code marketplace for these
-  skills.
+With [Agent Package Manager](https://microsoft.github.io/apm/):
 
-## Installation
-
-- Claude Code: `claude plugin marketplace add jpe-splunk/.agents`, then install a
-  plugin from it.
-- Other harnesses: copy or link `skills/<name>` into the harness's skill
-  directory, such as `~/.agents/skills`.
+```bash
+apm install jpe-splunk/agent-skills/packages/splunk#v0
+```
 
 ## Usage
 
-Each skill states in its `description` when an agent should use it. Call one
-directly by name, such as `/<plugin>:<skill>` in Claude Code.
+A repository names the package in its `apm.yml` and commits the installed files.
+The package brings the shared `core` package of
+[`jpe-ai-agents/agent-skills`](https://github.com/jpe-ai-agents/agent-skills)
+with it.
+
+| Package | What it covers |
+| --- | --- |
+| `splunk` | Build Splunk apps, tune searches and map fields to the CIM; Splunkbase MCP server |
+
+Skills:
+
+- `splunk-app-builder`
+- `search-performance-optimizer`
+- `field-extraction-and-cim-mapping`
+
+## Configuration
+
+- **Version:** `#v0` follows the newest 0.x release. The lockfile that
+  `apm install` writes records the exact commit.
+- **Tools:** set `targets: [claude, codex]` in your own `apm.yml`.
 
 ## Contributing
 
-A skill lives in the organization whose repositories it acts on. Write and
-check skills with the agentops `skill-builder` and `skill-eval` skills.
-Changes arrive by pull request.
+Changes arrive by pull request. See [AGENTS.md](AGENTS.md).
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE).
+Apache-2.0. See [LICENSE](LICENSE). Third-party skills keep their own licenses.
 
 ---
 
